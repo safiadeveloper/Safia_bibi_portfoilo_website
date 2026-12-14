@@ -10,12 +10,37 @@ A modern, responsive, SEO-engineered personal portfolio website built for **Safi
 
 ---
 
+## Portfolio Video Preview
+
+Watch the interactive hero introduction video featured on the portfolio (`safia.webm`):
+
+[![Safia Bibi Portfolio Video Preview](images/og-cover.jpg)](https://safiabibiportfolio.site/safia.webm)
+
+> **Direct Video File:** [`safia.webm`](./safia.webm) — Click the preview banner above to watch the live portfolio introduction video.
+
+---
+
+## Portfolio Screenshots
+
+| Desktop Hero & Bento View |  Social & Open Graph Preview |
+| :---: | :---: | :---: |
+| <img width="950" height="419" alt="image" src="https://github.com/user-attachments/assets/a42ce57c-9e5b-43f5-b7b9-2d637910332e" />
+ | <img width="950" height="410" alt="image" src="https://github.com/user-attachments/assets/94bd80b5-4c9f-4d56-8287-072c4980de69" />
+ |
+| Full-width editorial layout with gradient hero, live status badge, and Bento skills grid. | Mobile-first responsive layout with collapsible drawer and touch-friendly cards. | 1200x630px Open Graph & Twitter card banner (`images/og-cover.jpg`). |
+
+*(Note: Apne portfolio ke desktop aur mobile screenshots ko `images/portfolio-desktop.png` aur `images/portfolio-mobile.png` ke naam se save kar lein taake GitHub par yeh table automatically render ho jaye.)*
+
+---
+
 ## Table of Contents
 
+- [Portfolio Video Preview](#portfolio-video-preview)
+- [Portfolio Screenshots](#portfolio-screenshots)
 - [Overview & Design Philosophy](#overview--design-philosophy)
 - [Key Features](#key-features)
 - [Page Architecture & Sections](#page-architecture--sections)
-- [Featured Projects Showcase](#featured-projects-showcase)
+- [Featured Projects Listed](#featured-projects-listed)
 - [SEO & Structured Data (JSON-LD)](#seo--structured-data-json-ld)
 - [Tech Stack](#tech-stack)
 - [Project Folder & Asset Checklist](#project-folder--asset-checklist)
@@ -26,9 +51,8 @@ A modern, responsive, SEO-engineered personal portfolio website built for **Safi
 
 ## Overview & Design Philosophy
 
-This portfolio is crafted with a clean **white and deep rose-pink (`#a3124f` / `#5b0a2d`) aesthetic**, expressive editorial typography, and lightweight vanilla web standards to ensure fast load times, accessibility, and strong search engine visibility without heavy framework overhead.
+This portfolio is crafted with a clean **white and deep rose-pink (`#a3124f` / `#5b0a2d`) aesthetic**, expressive editorial typography, and lightweight vanilla web standards for fast load times, accessibility, and strong search engine visibility.
 
-### Design Highlights
 - **Typography Pairing:** Combines `Syne` (bold geometric headings), `Plus Jakarta Sans` (clean UI & body copy), and `Instrument Serif` (italic accent highlights).
 - **Responsive Mobile-First Layout:** Tailored breakpoints (`960px`, `900px`, `820px`, `760px`, `600px`, `520px`, `360px`) with a collapsible mobile navigation drawer, adaptive grids, and touch-friendly controls.
 - **Motion & Accessibility:** Includes scroll-reveal animations (`.rv`), floating badges, continuous marquees, and `@media (prefers-reduced-motion: reduce)` support.
@@ -37,8 +61,8 @@ This portfolio is crafted with a clean **white and deep rose-pink (`#a3124f` / `
 
 ## Key Features
 
-- **Interactive Hero Stage:** Supports an introductory video (`safia.webm`) with dual-canvas rendering, glow drop-shadows, fallback avatar initials, and toggleable captions.
-- **Live Availability Indicator:** Real-time pulsing status badge in the fixed glassmorphic header (`backdrop-filter: blur(16px)`).
+- **Interactive Hero Video Stage:** Renders `safia.webm` with dual-canvas layering, pink neon glow drop-shadows, fallback avatar initials, and toggleable captions.
+- **Live Availability Indicator:** Real-time pulsing status badge inside the fixed glassmorphic header (`backdrop-filter: blur(16px)`).
 - **Bento-Style Skills Grid:** Structured 4-column Bento layout highlighting core engineering domains, project metrics, and visual skill proficiency bars.
 - **Interactive Resume / CV Card:** Embedded digital CV with education, technical experience, core competencies, and quick action buttons.
 - **Infinite Testimonials Marquee:** Smooth horizontal scrolling review track that pauses on hover.
@@ -54,7 +78,7 @@ This portfolio is crafted with a clean **white and deep rose-pink (`#a3124f` / `
 3. **Skills & Services Marquee (`.mq`):** Angled full-width continuous ticker highlighting services and core technologies.
 4. **About & Career Timeline (`.about`, `.tl`):** Personal introduction, key delivery stats (`20+` projects), and chronological academic/professional milestones.
 5. **Skills Bento Grid (`.bento`):** Categorized cards covering Mobile Development, Web & SEO, AI & Automation, Databases/Backend, and Network/CCTV Configuration.
-6. **Featured Projects (`.pg`):** 3-column responsive card grid with hover elevation, gradient border masks, project previews, tech tags, and live/repository links.
+6. **Featured Projects (`.pg`):** 3-column responsive card grid with hover elevation, gradient border masks, tech tags, and live/repository links.
 7. **Curriculum Vitae (`.cv`):** Two-column structured resume layout with gradient header banner.
 8. **Client Testimonials (`.tk`):** Auto-scrolling review cards from international and local clients.
 9. **Frequently Asked Questions (`details`):** Expandable Q&A covering services, tech stack, hiring availability, and delivered work.
@@ -62,7 +86,7 @@ This portfolio is crafted with a clean **white and deep rose-pink (`#a3124f` / `
 
 ---
 
-## Featured Projects Showcase
+## Featured Projects Listed
 
 | # | Project Name | Category | Summary |
 | :--- | :--- | :--- | :--- |
@@ -80,16 +104,9 @@ This portfolio is crafted with a clean **white and deep rose-pink (`#a3124f` / `
 
 ## SEO & Structured Data (JSON-LD)
 
-The `<head>` section is thoroughly configured for search engines and social sharing:
-
 - **Meta & Social Tags:** Canonical URL, `hreflang="en"`, `robots` directives (`max-image-preview:large`), Open Graph (`og:type="profile"`), and Twitter `summary_large_image` cards.
-- **Schema.org `@graph`:**
-  - `WebSite` & `ProfilePage` entities linked to `https://safiabibiportfolio.site/`.
-  - `Person` schema detailing job title, location (`Mailsi, Punjab, Pakistan`), `alumniOf` (`University of Southern Punjab, Multan`), `knowsAbout`, `knowsLanguage` (`English`, `Urdu`, `Saraiki`), and `sameAs` social profiles.
-- **Rich Result Schemas:**
-  - `VideoObject` for the portfolio introduction video (`safia.webm`).
-  - `FAQPage` for common client and recruiter questions.
-  - `ItemList` indexing all 9 featured `CreativeWork` projects.
+- **Schema.org `@graph`:** `WebSite`, `ProfilePage`, and `Person` entities linked to `https://safiabibiportfolio.site/`.
+- **Rich Result Schemas:** `VideoObject` (`safia.webm`), `FAQPage`, and `ItemList` indexing all 9 featured `CreativeWork` projects.
 
 ---
 
@@ -104,15 +121,14 @@ The `<head>` section is thoroughly configured for search engines and social shar
 
 ## Project Folder & Asset Checklist
 
-Before deploying, verify that all referenced assets exist in their respective paths:
-
 ```text
 portfolio/
-├── index.html               # Main portfolio HTML document
-├── sitemap.xml              # XML sitemap referenced in <head>
-├── safia.webm               # Hero introduction video
-├── README.md                # Project documentation
+├── index.html                  # Main portfolio HTML document
+├── sitemap.xml                 # XML sitemap referenced in <head>
+├── safia.webm                  # Hero introduction video
+├── README.md                   # Project documentation
 └── images/
-    ├── favicon.png          # Browser tab icon
-    ├── og-cover.jpg         # Open Graph & Twitter social preview image
-    └── projects/            # Project preview screenshots used inside .shot cards
+    ├── favicon.png             # Browser tab icon
+    ├── og-cover.jpg            # Open Graph & Twitter social preview image
+    ├── portfolio-desktop.png   # Desktop view screenshot for README
+    └── portfolio-mobile.png    # Mobile view screenshot for README
